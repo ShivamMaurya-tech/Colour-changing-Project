@@ -1,0 +1,22 @@
+.btn1{
+    border-radius: 20px;
+    margin: 10px;
+    background-color: greenyellow;
+    
+
+}
+.btn2{
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+
+}
+
+.copycode{
+    border: 2px solid white;
+    height: fit-content;
+    width: fit-content;
+    font-size: large;
+    padding: 20px;
+    
+}
